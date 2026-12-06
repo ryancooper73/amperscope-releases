@@ -5,6 +5,15 @@
     <link>https://ryancooper73.github.io/amperscope-releases/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Version 1.6.0</title>
+      <pubDate>Sun, 06 Dec 2026 16:05:24 GMT</pubDate>
+      <sparkle:version>140</sparkle:version>
+      <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>New</h3><ul><li>explain screen-on time behind an info button</li><li>show screen-on time since the last full charge</li><li>screen-on time and battery used since the last full charge</li><li>record when the display sleeps and wakes</li><li>range buttons always respond and animate</li><li>draw the outgoing and incoming range during the transition</li><li>range buttons zoom to their span (view model)</li></ul><h3>Fixed</h3><ul><li>a top-up never counts as a full charge, an unseen charge does</li><li>range transitions never stall or depend on the wall clock</li></ul>]]></description>
+      <enclosure url="https://github.com/ryancooper73/amperscope-releases/releases/download/v1.6.0/Amperscope-1.6.0.dmg" length="4709075" type="application/octet-stream" sparkle:edSignature="ALvXf96kvmFTQK/vv2QccfWBN6usQ46UIZGOTwfxjhlBy4w8VhmCtbtYljyNPtjygPHo/SVuEZNTrOR29eDjDw=="/>
+    </item>
+    <item>
       <title>Version 1.5.3</title>
       <pubDate>Tue, 17 Nov 2026 19:17:59 GMT</pubDate>
       <sparkle:version>129</sparkle:version>
