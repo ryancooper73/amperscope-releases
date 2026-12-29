@@ -5,6 +5,15 @@
     <link>https://ryancooper73.github.io/amperscope-releases/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Version 1.6.1</title>
+      <pubDate>Tue, 29 Dec 2026 09:28:59 GMT</pubDate>
+      <sparkle:version>144</sparkle:version>
+      <sparkle:shortVersionString>1.6.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Fixed</h3><ul><li>show the full power of a charge that ran during sleep</li></ul>]]></description>
+      <enclosure url="https://github.com/ryancooper73/amperscope-releases/releases/download/v1.6.1/Amperscope-1.6.1.dmg" length="4709267" type="application/octet-stream" sparkle:edSignature="BTHsiTkMs3unJdh+OKz0MV2MGlUknEBBkRoNtnK0qO0mT+WJKjxsTHJO+PQUCGuMBIVvhzbbEHswLHS0HYtjBQ=="/>
+    </item>
+    <item>
       <title>Version 1.6.0</title>
       <pubDate>Sun, 06 Dec 2026 16:05:24 GMT</pubDate>
       <sparkle:version>140</sparkle:version>
